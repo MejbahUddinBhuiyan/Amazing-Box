@@ -1,4 +1,4 @@
-# 🎮 Amazing Box – Optimized OpenGL Animation (Python)
+# 🎮 Amazing Box – OpenGL Animation (Python)
 
 ## 📌 Project Overview
 Amazing Box is an interactive 2D animation project developed using **PyOpenGL** and **GLUT**.  
@@ -107,3 +107,4 @@ BRAC University
 This project is intended for educational and academic use.  
 You are free to modify and extend it.
     
+
