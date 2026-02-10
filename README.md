@@ -1,140 +1,109 @@
-🎮 Amazing Box – Optimized OpenGL Animation (Python)
-📌 Project Overview
+# 🎮 Amazing Box – Optimized OpenGL Animation (Python)
 
-Amazing Box is an interactive 2D animation project built using PyOpenGL and GLUT.
-Users can dynamically create moving points (balls) inside a window, control their speed, toggle blinking effects, and freeze/unfreeze animation in real time.
+## 📌 Project Overview
+Amazing Box is an interactive 2D animation project developed using **PyOpenGL** and **GLUT**.  
+The program allows users to create moving balls dynamically, control their speed, toggle blinking effects, and freeze or resume the animation in real time.
 
-This project demonstrates:
+This project focuses on **efficient rendering, smooth animation, and responsive user interaction**.
 
-Event-driven programming
+---
 
-Real-time animation
+## 🛠 Technologies Used
+- Python 3.x
+- PyOpenGL
+- GLUT (OpenGL Utility Toolkit)
 
-Efficient rendering optimization
+---
 
-Keyboard and mouse interaction using OpenGL
+## 🖥 Window Configuration
+- **Width:** 1000 pixels  
+- **Height:** 500 pixels  
+- **Projection:** 2D Orthographic  
 
-🛠 Technologies Used
+---
 
-Python 3.x
+## 🎯 Features
 
-PyOpenGL
+### 🟢 Ball Creation
+- Right mouse click creates a new ball at the cursor position.
+- Each ball:
+  - Moves diagonally
+  - Has a random color
+  - Bounces off the window boundaries
 
-GLUT (OpenGL Utility Toolkit)
+---
 
-🖥 Window Specifications
-Property	Value
-Width	1000 pixels
-Height	500 pixels
-Coordinate System	2D Orthographic
-🎯 Features
-🟢 Dynamic Ball Creation
+### ⚡ Speed Control
+- **Up Arrow (⬆)** → Increases speed (×2)
+- **Down Arrow (⬇)** → Decreases speed (÷2)
+- Speed changes apply to all existing balls.
 
-Right Mouse Click creates a new ball at the cursor position.
+---
 
-Each ball:
+### ✨ Blinking Effect
+- **Left mouse click** toggles blinking ON or OFF.
+- When blinking is enabled, balls alternate between their original color and black.
 
-Moves diagonally
+---
 
-Has a random color
+### ❄ Freeze / Resume
+- **Space Bar** freezes or resumes all motion and blinking.
 
-Bounces off window boundaries
+---
 
-⚡ Speed Control
+## 🎮 Controls Summary
 
-⬆ Up Arrow → Double the speed of all balls
+| Input | Action |
+|------|-------|
+| Right Mouse Click | Create a new ball |
+| Left Mouse Click | Toggle blinking |
+| Space Bar | Freeze / Resume |
+| Up Arrow | Increase speed |
+| Down Arrow | Decrease speed |
 
-⬇ Down Arrow → Halve the speed of all balls
+---
 
-Speed changes apply globally and instantly.
+## 🚀 Performance Optimizations
+- Timer-based animation (~60 FPS)
+- Single redraw per frame
+- No blocking console output during interaction
+- Efficient color and blinking state handling
+- Smooth and responsive ball creation
 
-✨ Blinking Effect
+---
 
-Left Mouse Click toggles blinking ON/OFF
+## 📂 Project Structure
 
-When enabled:
+  Amazing_Box/  
+     ├── main.py  
+     └── README.md
 
-Balls blink between their original color and black
+---
 
-Blinking is time-controlled for smooth visuals
+## ▶ How to Run
 
-❄ Freeze / Resume Animation
-
-Space Bar (SPACE)
-
-Freeze all motion and blinking
-
-Press again to resume
-
-🚀 Performance Optimizations
-
-This optimized version ensures instant responsiveness and smooth animation:
-
-✔ No blocking print() calls during rendering
-✔ Single glutPostRedisplay() per frame
-✔ Timer-based animation (~60 FPS)
-✔ Efficient color and blinking state handling
-✔ Reduced redundant OpenGL state changes
-
-🎮 Controls Summary
-Input	Action
-Right Click	Create a new ball
-Left Click	Toggle blinking
-Space Bar	Freeze / Resume
-Up Arrow	Increase speed
-Down Arrow	Decrease speed
-🧠 Program Structure
-Amazing_Box/
-│
-├── main.py          # Main OpenGL application
-├── README.md        # Project documentation
-
-🔹 Key Components
-
-NewPoint class → Handles movement, color, and rendering
-
-Timer-based loop → Ensures stable FPS
-
-Event listeners → Keyboard & mouse interaction
-
-Orthographic projection → Simple 2D rendering
-
-▶ How to Run
-1️⃣ Install Required Packages
+### 1️⃣ Install Dependencies
+```bash
 pip install PyOpenGL PyOpenGL_accelerate
 
-2️⃣ Run the Program
 python main.py
 
 🧪 Tested Environment
 
-OS: Windows / Linux
+    -Python 3.9+
 
-Python: 3.9+
+    -Windows / Linux
 
-GPU: Integrated or Dedicated
-
-OpenGL: 2.0+
-
-📈 Possible Extensions
-
-Ball-to-ball collision detection
-
-Gravity and physics-based motion
-
-Trail or glow effects
-
-Shape variation (circles, squares)
-
-Migration to Modern OpenGL (VBO/VAO)
-
-👨‍💻 Author
-
-Mejbah Uddin Bhuiyan
-BSc in Computer Science & Engineering
+    -OpenGL 2.0+
+```
+### 👨‍💻 Author: 
+Mejbah Uddin Bhuiyan<br>
+BSc in Computer Science & Engineering<br>
 BRAC University
 
-📜 License
 
-This project is for educational and academic use.
+### 📜 License
+
+This project is intended for educational and academic use.  
 You are free to modify and extend it.
+    
