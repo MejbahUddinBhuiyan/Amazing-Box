@@ -1,6 +1,6 @@
-# 🎮 Amazing Box – OpenGL Animation (Python)
+#  Amazing Box – OpenGL Animation (Python)
 
-## 📌 Project Overview
+##  Project Overview
 Amazing Box is an interactive 2D animation project developed using **PyOpenGL** and **GLUT**.  
 The program allows users to create moving balls dynamically, control their speed, toggle blinking effects, and freeze or resume the animation in real time.
 
@@ -8,23 +8,23 @@ This project focuses on **efficient rendering, smooth animation, and responsive 
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 - Python 3.x
 - PyOpenGL
 - GLUT (OpenGL Utility Toolkit)
 
 ---
 
-## 🖥 Window Configuration
+## Window Configuration
 - **Width:** 1000 pixels  
 - **Height:** 500 pixels  
 - **Projection:** 2D Orthographic  
 
 ---
 
-## 🎯 Features
+## Features
 
-### 🟢 Ball Creation
+### Ball Creation
 - Right mouse click creates a new ball at the cursor position.
 - Each ball:
   - Moves diagonally
@@ -33,25 +33,25 @@ This project focuses on **efficient rendering, smooth animation, and responsive 
 
 ---
 
-### ⚡ Speed Control
+### Speed Control
 - **Up Arrow (⬆)** → Increases speed (×2)
 - **Down Arrow (⬇)** → Decreases speed (÷2)
 - Speed changes apply to all existing balls.
 
 ---
 
-### ✨ Blinking Effect
+### Blinking Effect
 - **Left mouse click** toggles blinking ON or OFF.
 - When blinking is enabled, balls alternate between their original color and black.
 
 ---
 
-### ❄ Freeze / Resume
+### Freeze / Resume
 - **Space Bar** freezes or resumes all motion and blinking.
 
 ---
 
-## 🎮 Controls Summary
+## Controls Summary
 
 | Input | Action |
 |------|-------|
@@ -63,7 +63,7 @@ This project focuses on **efficient rendering, smooth animation, and responsive 
 
 ---
 
-## 🚀 Performance Optimizations
+## Performance Optimizations
 - Timer-based animation (~60 FPS)
 - Single redraw per frame
 - No blocking console output during interaction
@@ -72,7 +72,7 @@ This project focuses on **efficient rendering, smooth animation, and responsive 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
   Amazing_Box/  
      ├── main.py  
@@ -88,7 +88,7 @@ pip install PyOpenGL PyOpenGL_accelerate
 
 python main.py
 
-🧪 Tested Environment
+Tested Environment
 
     -Python 3.9+
 
@@ -96,13 +96,13 @@ python main.py
 
     -OpenGL 2.0+
 ```
-### 👨‍💻 Author: 
+### Author: 
 Mejbah Uddin Bhuiyan<br>
 BSc in Computer Science & Engineering<br>
 BRAC University
 
 
-### 📜 License
+### License
 
 This project is intended for educational and academic use.  
 You are free to modify and extend it.
